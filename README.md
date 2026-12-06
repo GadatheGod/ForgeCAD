@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/banner.svg" alt="ForgeCAD — a wireframe isometric cube drawing itself edge by edge" width="100%"/>
+</div>
+
 # ForgeCAD 🔩
 ### Lightweight STEP/IGES CAD Tool — KISS Edition
 

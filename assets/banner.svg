@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10141f"/><stop offset="100%" stop-color="#07090f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="260" rx="16" fill="url(#bg)" stroke="#232a3d"/>
+
+  <text x="60" y="85" font-family="'Segoe UI',sans-serif" font-size="38" font-weight="800" fill="#7fb3ff">ForgeCAD</text>
+  <text x="62" y="120" font-family="'Segoe UI',sans-serif" font-size="17" fill="#9aa8c7">STEP / IGES viewer + basic manipulator</text>
+  <text x="62" y="150" font-family="'Segoe UI',sans-serif" font-size="13" fill="#5a6885">Open engineering files. Inspect, rotate, measure. Python + PyQt.</text>
+
+  <!-- self-drawing isometric cube -->
+  <g transform="translate(700,130)" stroke="#7fb3ff" stroke-width="2.5" fill="none" stroke-linejoin="round">
+    <!-- top face -->
+    <path d="M0 -70 L65 -37 L0 -4 L-65 -37 Z" stroke-dasharray="280" stroke-dashoffset="280">
+      <animate attributeName="stroke-dashoffset" values="280;0;0;280" keyTimes="0;.35;.8;1" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <!-- verticals -->
+    <path d="M-65 -37 L-65 40 M0 -4 L0 73 M65 -37 L65 40" stroke-dasharray="240" stroke-dashoffset="240">
+      <animate attributeName="stroke-dashoffset" values="240;240;0;0;240" keyTimes="0;.3;.6;.8;1" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <!-- bottom edges -->
+    <path d="M-65 40 L0 73 L65 40" stroke-dasharray="160" stroke-dashoffset="160">
+      <animate attributeName="stroke-dashoffset" values="160;160;0;0;160" keyTimes="0;.5;.75;.8;1" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <!-- face fill flash -->
+    <path d="M0 -70 L65 -37 L0 -4 L-65 -37 Z" fill="#7fb3ff" stroke="none" opacity="0">
+      <animate attributeName="opacity" values="0;0;.25;0;0" keyTimes="0;.35;.5;.7;1" dur="5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <!-- orbiting measurement callout -->
+  <g font-family="monospace" font-size="13" fill="#4ade80">
+    <text x="820" y="90">R 25.00 mm
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.5;.8;1" dur="5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
